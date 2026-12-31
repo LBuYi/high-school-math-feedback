@@ -4,3 +4,5 @@ b976941d4d4c3ef52417c77c18449ea92262ebba17b0d5dfd68f3772eff6abb3  anhui-high-sch
 88f166a62cc8d06560985b1fe68a532876312ff005e0ce0976314a9249dc7bae  high-school-math-feedback-v1.4.16.zip
 52dd80f92dbab3bf16bc72d0d379435cac501208f18cd81f53c9eaa6654537d1  anhui-high-school-science-feedback-v1.0.12.zip
 048d5decd7cd0cd475939449db8951405c335381d937f4e27df06a89f0c02a7d  high-school-math-feedback-v1.4.17.zip
+2c44aaec01fd30d9299e29e11716a88b90c2df4090af6e9ee4d6f58834e76c93  anhui-high-school-science-feedback-v1.0.13.zip
+3e0e2fb7820d200d3432595e7a51428884effacbbbecdcbd74795d43aae56942  high-school-math-feedback-v1.4.19.zip
