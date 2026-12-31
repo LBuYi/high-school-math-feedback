@@ -12,12 +12,12 @@
 $skill-installer 请用安装器从 LBuYi/high-school-math-feedback 的 main 分支安装两个技能。
 路径是 skills/anhui-high-school-science-feedback 和 skills/high-school-math-feedback。
 如果已安装同名旧版，只备份这两个旧技能目录到技能扫描范围之外，再安装。不要改动其他技能。
-确认 SKILL.md 的 metadata.version 分别是 1.0.12 和 1.4.17，并报告安装路径。
+确认 SKILL.md 的 metadata.version 分别是 1.0.13 和 1.4.19，并报告安装路径。
 ~~~
 
-安装后新开会话。合肥数学、物理、化学、生物学（含单科）使用 $anhui-high-school-science-feedback，其他高中数学可用 $high-school-math-feedback。
+若当前项目已有指定版本，先核对技能路径和版本，保留旧版及其配套文件。安装后新开会话。合肥数学、物理、化学、生物学（含单科）使用 $anhui-high-school-science-feedback，其他高中数学可用 $high-school-math-feedback。
 
-## 合肥高中理科 v1.0.12
+## 合肥高中理科 v1.0.13
 
 适用合肥市普通高中数学、物理、化学、生物学的错题反馈。根据本校教材与进度，制作家长反馈、学生分层训练和逐问规范解析。需要配练时先查课程项目的本地题库，再自行打开组卷网核读需补的题。独立验题后把优质题留在课程项目。
 
@@ -25,14 +25,14 @@ $skill-installer 请用安装器从 LBuYi/high-school-math-feedback 的 main 分
 
 [四科技能入口](skills/anhui-high-school-science-feedback/SKILL.md) · [完整四科 SOP](skills/anhui-high-school-science-feedback/references/hefei-feedback-sop.md) · [学生解析答题规范](skills/anhui-high-school-science-feedback/references/学生解析答题规范.md) · [本地题库维护](skills/anhui-high-school-science-feedback/references/本地题库维护.md) · [解析配图](skills/anhui-high-school-science-feedback/references/solution-visuals.md)
 
-[下载四科单技能 ZIP（v1.0.12）](downloads/anhui-high-school-science-feedback-v1.0.12.zip)
+[下载四科单技能 ZIP（v1.0.13）](downloads/anhui-high-school-science-feedback-v1.0.13.zip)
 
-## 通用高中数学 v1.4.17
+## 通用高中数学 v1.4.19
 
 
 **其他 AI 工具的使用者，从这里开始：**
 
-- [下载单技能 ZIP（v1.4.17）](https://raw.githubusercontent.com/LBuYi/high-school-math-feedback/main/downloads/high-school-math-feedback-v1.4.17.zip)：适合 Claude 上传，或解压后安装到其他工具。
+- [下载单技能 ZIP（v1.4.19）](https://raw.githubusercontent.com/LBuYi/high-school-math-feedback/main/downloads/high-school-math-feedback-v1.4.19.zip)：适合 Claude 上传，或解压后安装到其他工具。
 - [其他 AI 工具的安装与操作流程](docs/USAGE-OTHER-AI.md)：包含 Claude、Claude Code、Cursor、Gemini CLI，以及无 Skills 入口的备用用法。
 - [下载完整仓库](https://github.com/LBuYi/high-school-math-feedback/archive/refs/heads/main.zip)：包含说明、源码和下载包。完整仓库 ZIP 多了一层目录，不要直接当作单技能包上传。
 
@@ -40,7 +40,7 @@ Codex 安装使用上面的两技能安装提示，也可只安装通用数学�
 
 其他工具的安装步骤已根据官方文档核对，见[操作指南](docs/USAGE-OTHER-AI.md)。尚未在这些客户端逐一完成端到端实测；导入成功后仍需检查网页访问、命令执行和文件导出能力。
 
-v1.4.17 支持原错题与练习同组、整题统一答题区、可选卷尾综合和逐问分行解析。批量脚本将知识点和技巧放在解析册，不在训练页提前出现。按所考的区间、端点或分类配数学图象，正文仍写全推导。单技能包含虚构示例与本地脚本。 [另一台设备安装](skills/high-school-math-feedback/references/install-on-another-device.md) · [批量处理](skills/high-school-math-feedback/references/batch-processing.md)
+v1.4.19 支持原错题与练习同组、整题统一答题区、可选卷尾综合和逐问分行解析。批量脚本将知识点和技巧放在解析册，不在训练页提前出现。按所考的区间、端点或分类配数学图象，正文仍写全推导。单技能包含虚构示例与本地脚本。 [另一台设备安装](skills/high-school-math-feedback/references/install-on-another-device.md) · [批量处理](skills/high-school-math-feedback/references/batch-processing.md)
 
 ## 第一次使用
 
@@ -52,7 +52,7 @@ v1.4.17 支持原错题与练习同组、整题统一答题区、可选卷尾综
 使用 $high-school-math-feedback，处理【材料文件夹】中【学生或班级】的【测试批次】。
 根据原题、完整作答和教师批改分析，区分已经看到的错误和仍待确认的原因。
 默认写一段老师发给家长的反馈，孩子也读得懂。结合具体作答说明问题和接下来的练法。
-参考能实际读取的组卷网近期题或经典题，按学生问题设计训练，题量由训练目标决定。
+先查教师指定题与可用的本地题库，缺题时再查组卷网。按学生需要重新做出的判断设计训练。
 原错题后接对应练习，综合题按需放卷尾。小问顺序分行，整题统一留白，不先给解题提示。解析写全高中规范步骤，配图时引用图上信息，各组末分点写解题技巧。
 用 SymPy 核验适用的数学结论，必要时配数学图，并逐页检查 PDF 排版。
 分别输出反馈 TXT、学生训练 PDF、学生解析 PDF、独立复测 PDF、教师答案与核对卡。
@@ -107,7 +107,7 @@ python -m pip install -r skills/high-school-math-feedback/requirements.txt
 python skills/high-school-math-feedback/scripts/inspect_runtime.py
 ```
 
-以上相对路径以仓库根目录为起点；通过安装器安装后，请让 AI 定位实际技能目录。本版已在 Windows、Python 3.12、SymPy 1.14.0、pypdf 6.21.2 环境验证过相关脚本；其他平台的编译器路径和字体仍需检查。MarkItDown、Matplotlib、Pillow 是按任务选择的辅助工具，不要求全部安装。
+以上相对路径以仓库根目录为起点；通过安装器安装后，请让 AI 定位实际技能目录。此前版本已在 Windows、Python 3.12、SymPy 1.14.0、pypdf 6.21.2 环境验证过相关脚本；其他平台的编译器路径和字体仍需检查。MarkItDown、Matplotlib、Pillow 是按任务选择的辅助工具，不要求全部安装。
 
 ## 组卷网如何使用
 

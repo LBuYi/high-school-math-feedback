@@ -31,6 +31,7 @@ tmp/
 *.webp
 *.zip
 !downloads/high-school-math-feedback-v*.zip
+!downloads/anhui-high-school-science-feedback-v*.zip
 *.docx
 *.xlsx
 *.aux
